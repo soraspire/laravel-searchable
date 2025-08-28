@@ -1,0 +1,37 @@
+{
+    "name": "soraspire/laravel-searchable",
+    "description": "A Laravel package that provides a flexible Searchable trait with support for custom operators (like, regex, soundex, fulltext, etc.)",
+    "keywords": [
+        "laravel",
+        "search",
+        "eloquent",
+        "query",
+        "trait",
+        "filter"
+    ],
+    "license": "MIT",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Team PHP-FE"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "illuminate/support": ">=10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Soraspire\\Searchable\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Soraspire\\Searchable\\ServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
