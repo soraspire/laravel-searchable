@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Traits;
+namespace Soraspire\Searchable\Traits;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Arr;
